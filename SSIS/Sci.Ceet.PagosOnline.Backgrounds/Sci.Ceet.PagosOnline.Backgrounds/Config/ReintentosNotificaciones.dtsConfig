@@ -4,7 +4,7 @@
 		<DTSConfigurationFileInfo GeneratedBy="NIGHTWOLF\Administrator" GeneratedFromPackageName="ReintentosNotificaciones" GeneratedFromPackageID="{635D8CE4-F425-4915-9402-1A88E76CB776}" GeneratedDate="21/08/2013 05:47:46 p.m."/>
 	</DTSConfigurationHeading>
 	<Configuration ConfiguredType="Property" Path="\Package.Connections[NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa].Properties[ConnectionString]" ValueType="String">
-		<ConfiguredValue>Data Source=atalanta,8081;User ID=sci;Password=PruebA01;Initial Catalog=CEETPagosOnline;Provider=SQLNCLI10.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-ReintentosNotificaciones-{F7A865EC-A05B-4064-BACA-5A146E387111}NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa;</ConfiguredValue>
+		<ConfiguredValue>Data Source=atalanta,8081;User ID=sci;Password=PruebA01;Initial Catalog=CEETPagosOnline;Provider=MSOLEDBSQL;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-ReintentosNotificaciones-{F7A865EC-A05B-4064-BACA-5A146E387111}NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa;</ConfiguredValue>
 	</Configuration>
 	<Configuration ConfiguredType="Property" Path="\Package.Variables[User::UrlServicio].Properties[Value]" ValueType="String">
 		<ConfiguredValue>http://ariadna/ReintentosNotificaciones/ServicioReintentosNotificaciones.xamlx</ConfiguredValue>
