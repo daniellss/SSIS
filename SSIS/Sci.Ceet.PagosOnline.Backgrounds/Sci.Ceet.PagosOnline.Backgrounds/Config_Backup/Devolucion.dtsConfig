@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTSConfiguration>
+	<DTSConfigurationHeading>
+		<DTSConfigurationFileInfo GeneratedBy="CEET\cesgri" GeneratedFromPackageName="Devolucion" GeneratedFromPackageID="{FB6F3F51-3C2F-4EAD-9778-097E4EC153FF}" GeneratedDate="04/09/2013 10:30:22 a.m."/>
+	</DTSConfigurationHeading>
+	<Configuration ConfiguredType="Property" Path="\Package.Connections[SistemaApoyoConnection].Properties[ConnectionString]" ValueType="String">
+		<ConfiguredValue>Data Source=MEROPE;User ID=sa;Password=MediosPago2014*;Initial Catalog=SistemaApoyoPagosOnline;Provider=SQLNCLI10.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-Devolucion-{443C93E6-2C95-49D2-9146-F5D47456E821}DESARROLLO-DIEG\SQL2008R2.CEETPagosOnline.sa;</ConfiguredValue>
+	</Configuration>
+	<Configuration ConfiguredType="Property" Path="\Package.Variables[User::UrlServicio].Properties[Value]" ValueType="String">
+		<ConfiguredValue>http://ariadna/Devolucion/ServicioDevolucion.xamlx</ConfiguredValue>
+	</Configuration>
+</DTSConfiguration>

@@ -4,7 +4,7 @@
 		<DTSConfigurationFileInfo GeneratedBy="NIGHTWOLF\Administrator" GeneratedFromPackageName="ConsultasPagos" GeneratedFromPackageID="{773DD0AC-3F3B-43DB-B046-E4A8AC143F58}" GeneratedDate="09/08/2013 07:17:26 a.m."/>
 	</DTSConfigurationHeading>
 	<Configuration ConfiguredType="Property" Path="\Package.Connections[NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa].Properties[ConnectionString]" ValueType="String">
-		<ConfiguredValue>Data Source=atalanta,8081;User ID=sci;Password=PruebA01;Initial Catalog=CEETPagosOnline;Provider=SQLNCLI10.1;Persist Security Info=True;Application Name=SSIS-ConsultasPagos-{5C644BC5-FEA4-4665-A731-69326346DFFD}NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa;Auto Translate=False;</ConfiguredValue>
+		<ConfiguredValue>Data Source=atalanta,8081;User ID=sci;Password=PruebA01;Initial Catalog=CEETPagosOnline;Provider=MSOLEDBSQL;Persist Security Info=True;Application Name=SSIS-ConsultasPagos-{5C644BC5-FEA4-4665-A731-69326346DFFD}NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa;Auto Translate=False;</ConfiguredValue>
 	</Configuration>
 	<Configuration ConfiguredType="Property" Path="\Package.Variables[User::UrlServicio].Properties[Value]" ValueType="String">
 		<ConfiguredValue>http://ariadna/ConsultaPagos/ServicioConsultaPagosPendientes.xamlx</ConfiguredValue>

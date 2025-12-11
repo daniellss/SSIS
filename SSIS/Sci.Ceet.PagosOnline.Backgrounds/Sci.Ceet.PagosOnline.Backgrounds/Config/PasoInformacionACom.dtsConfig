@@ -4,9 +4,9 @@
 		<DTSConfigurationFileInfo GeneratedBy="NIGHTWOLF\Administrator" GeneratedFromPackageName="PasoInformacionACom" GeneratedFromPackageID="{228C83C9-851D-4571-8EE0-4945584FBCB1}" GeneratedDate="13/11/2013 11:31:14 a.m."/>
 	</DTSConfigurationHeading>
 	<Configuration ConfiguredType="Property" Path="\Package.Connections[BD_COM].Properties[ConnectionString]" ValueType="String">
-		<ConfiguredValue>Data Source=MEROPE;User ID=sa;Password=MediosPago2014*;Initial Catalog=SistemaApoyoPagosOnline;Provider=SQLNCLI10.1;Persist Security Info=True;Application Name=SSIS-PasoInformacionACom-{F8C64293-F4A1-4AFC-AA7F-A95897590CD7}NIGHTWOLF\SQL2008R2.SistemaApoyoPagosOnline.sa;Auto Translate=False;</ConfiguredValue>
+		<ConfiguredValue>Data Source=MEROPE;User ID=sa;Password=MediosPago2014*;Initial Catalog=SistemaApoyoPagosOnline;Provider=MSOLEDBSQL;Persist Security Info=True;Application Name=SSIS-PasoInformacionACom-{F8C64293-F4A1-4AFC-AA7F-A95897590CD7}NIGHTWOLF\SQL2008R2.SistemaApoyoPagosOnline.sa;Auto Translate=False;</ConfiguredValue>
 	</Configuration>
 	<Configuration ConfiguredType="Property" Path="\Package.Connections[BD_PCI].Properties[ConnectionString]" ValueType="String">
-		<ConfiguredValue>Data Source=atalanta,8081;User ID=sci;Password=PruebA01;Initial Catalog=CEETPagosOnline;Provider=SQLNCLI10.1;Persist Security Info=True;Application Name=SSIS-PasoInformacionACom-{618A8299-0BEF-4340-BE92-406C94BB3A60}NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa;Auto Translate=False;</ConfiguredValue>
+		<ConfiguredValue>Data Source=atalanta,8081;User ID=sci;Password=PruebA01;Initial Catalog=CEETPagosOnline;Provider=MSOLEDBSQL;Persist Security Info=True;Application Name=SSIS-PasoInformacionACom-{618A8299-0BEF-4340-BE92-406C94BB3A60}NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa;Auto Translate=False;</ConfiguredValue>
 	</Configuration>
 </DTSConfiguration>
