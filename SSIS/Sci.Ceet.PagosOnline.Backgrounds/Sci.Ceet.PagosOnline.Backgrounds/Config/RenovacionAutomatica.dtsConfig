@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<DTSConfiguration>
+	<DTSConfigurationHeading>
+		<DTSConfigurationFileInfo GeneratedBy="NIGHTWOLF\Administrator" GeneratedFromPackageName="RenovacionAutomatica" GeneratedFromPackageID="{3E842EF0-2EC7-4FF8-8654-A3B3D007907A}" GeneratedDate="01/10/2014 10:17:26 a. m."/>
+	</DTSConfigurationHeading>
+	<Configuration ConfiguredType="Property" Path="\Package.Connections[SistemaApoyoConnection].Properties[ConnectionString]" ValueType="String">
+		<ConfiguredValue>Data Source=MEROPE;User ID=sa;Password=MediosPago2014*;Initial Catalog=SistemaApoyoPagosOnline;Provider=SQLNCLI10.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-Devolucion-{443C93E6-2C95-49D2-9146-F5D47456E821}DESARROLLO-DIEG\SQL2008R2.CEETPagosOnline.sa;</ConfiguredValue>
+	</Configuration>
+	<Configuration ConfiguredType="Property" Path="\Package.Variables[User::TiempoEjecucion].Properties[Value]" ValueType="Int32">
+		<ConfiguredValue>28</ConfiguredValue>
+	</Configuration>
+	<Configuration ConfiguredType="Property" Path="\Package.Variables[User::TiempoEsperaEjecucion].Properties[Value]" ValueType="Int32">
+		<ConfiguredValue>60</ConfiguredValue>
+	</Configuration>
+	<Configuration ConfiguredType="Property" Path="\Package.Variables[User::UrlServicio].Properties[Value]" ValueType="String">
+		<ConfiguredValue>http://ariadna/RenovacionAutomatica/ServicioRenovacionAutomatica.xamlx</ConfiguredValue>
+	</Configuration>
+</DTSConfiguration>

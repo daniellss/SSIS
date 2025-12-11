@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{D183A3D8-5FD8-494B-B014-37F57B35E655}") = "Sci.Ceet.PagosOnline.Backgrounds", "Sci.Ceet.PagosOnline.Backgrounds\Sci.Ceet.PagosOnline.Backgrounds.dtproj", "{A19B56EA-C934-4820-AC43-4852BD8A0B5E}"
+EndProject
+Global
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 2
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://devninja.visualstudio.com/DefaultCollection
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = Sci.Ceet.PagosOnline.Backgrounds\\Sci.Ceet.PagosOnline.Backgrounds.dtproj
+		SccProjectName1 = Sci.Ceet.PagosOnline.Backgrounds
+		SccLocalPath1 = Sci.Ceet.PagosOnline.Backgrounds
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A19B56EA-C934-4820-AC43-4852BD8A0B5E}.Development|Default.ActiveCfg = Development
+		{A19B56EA-C934-4820-AC43-4852BD8A0B5E}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

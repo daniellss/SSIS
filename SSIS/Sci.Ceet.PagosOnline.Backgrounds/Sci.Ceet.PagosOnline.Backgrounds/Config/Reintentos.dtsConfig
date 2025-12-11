@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTSConfiguration>
+	<DTSConfigurationHeading>
+		<DTSConfigurationFileInfo GeneratedBy="NIGHTWOLF\Administrator" GeneratedFromPackageName="Reintentos" GeneratedFromPackageID="{62D4A5BE-446F-4344-9AEC-05FCBDDA99AF}" GeneratedDate="14/08/2013 08:08:40 a.m."/>
+	</DTSConfigurationHeading>
+	<Configuration ConfiguredType="Property" Path="\Package.Connections[NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa].Properties[ConnectionString]" ValueType="String">
+		<ConfiguredValue>Data Source=atalanta,8081;User ID=sci;Password=PruebA01;Initial Catalog=CEETPagosOnline;Provider=SQLNCLI10.1;Persist Security Info=True;Auto Translate=False;Application Name=SSIS-Reintentos-{B0EEAA8D-8856-4EDE-9B6C-68F45A13E207}NIGHTWOLF\SQL2008R2.CEETPagosOnline.sa;</ConfiguredValue>
+	</Configuration>
+	<Configuration ConfiguredType="Property" Path="\Package.Variables[User::UrlServicio].Properties[Value]" ValueType="String">
+		<ConfiguredValue>http://ariadna/ReintentosSolicitudes/ServicioReintentosSolicitudes.xamlx</ConfiguredValue>
+	</Configuration>
+</DTSConfiguration>
